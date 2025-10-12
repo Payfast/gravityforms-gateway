@@ -9,7 +9,7 @@ support@payfast.help should you require any assistance.
 
 1. **Download the Latest Release**
     - Visit the [releases page](https://github.com/Payfast/gravityforms-gateway/releases) and
-      download [gravity-forms-paygate-plugin.zip](https://github.com/Payfast/gravityforms-gateway/releases/download/v2.6.0/gravity-forms-paygate-plugin.zip).
+      download [gravity-forms-paygate-plugin.zip](https://github.com/Payfast/gravityforms-gateway/releases/download/v2.7.0/gravity-forms-paygate-plugin.zip).
 
 2. **Install the Plugina**
     - Log in to your WordPress Admin panel.
