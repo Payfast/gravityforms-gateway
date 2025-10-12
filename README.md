@@ -1,6 +1,6 @@
 # gravityforms-gateway
 
-## Payfast Gateway Gravity Forms Plugin v2.7.0 for Gravity Forms v2.9.18
+## Payfast Gateway Gravity Forms module v2.7.0 for Gravity Forms v2.9.18
 
 This is the Paygate plugin for Gravity Forms. Please feel free to contact the Payfast support team at
 support@payfast.help should you require any assistance.
