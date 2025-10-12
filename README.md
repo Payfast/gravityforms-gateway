@@ -1,6 +1,6 @@
-# PayWeb_Gravity_Forms
+# gravityforms-gateway
 
-## Paygate Gravity Forms Plugin v2.6.1 for Gravity Forms v2.9.1
+## Payfast Gateway Gravity Forms Plugin v2.7.0 for Gravity Forms v2.9.18
 
 This is the Paygate plugin for Gravity Forms. Please feel free to contact the Payfast support team at
 support@payfast.help should you require any assistance.
@@ -8,10 +8,10 @@ support@payfast.help should you require any assistance.
 ## Installation
 
 1. **Download the Latest Release**
-    - Visit the [releases page](https://github.com/Paygate/PayWeb_Gravity_Forms/releases) and
-      download [gravity-forms-paygate-plugin.zip](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/download/v2.6.1/gravity-forms-paygate-plugin.zip).
+    - Visit the [releases page](https://github.com/Payfast/gravityforms-gateway/releases) and
+      download [gravity-forms-paygate-plugin.zip](https://github.com/Payfast/gravityforms-gateway/releases/download/v2.6.0/gravity-forms-paygate-plugin.zip).
 
-2. **Install the Plugin**
+2. **Install the Plugina**
     - Log in to your WordPress Admin panel.
     - Navigate to **Plugins > Add New > Upload Plugin**.
     - Click **Choose File** and locate the `gravity-forms-paygate-plugin.zip` file.
@@ -20,9 +20,9 @@ support@payfast.help should you require any assistance.
 
 3. **Configure the Plugin**
     - Click on the **Forms** link in your WordPress Admin.
-    - Select the form you want to integrate with Paygate.
-    - Under **Form Settings**, click **Paygate**.
-    - Under the **Paygate Feeds** section, click **Add New** and provide the required data:
+    - Select the form you want to integrate with Payfast Gateway.
+    - Under **Form Settings**, click **Payfast Gateway**.
+    - Under the **Payfast Gateway Feeds** section, click **Add New** and provide the required data:
         - **Transaction Type**: Select "Products and Services."
         - **Map Paygate Fields**: Ensure the following fields are properly mapped:
             - Pricing Fields
