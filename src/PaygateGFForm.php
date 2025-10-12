@@ -12,13 +12,13 @@ class PaygateGFForm
         $description = '
             <p style="text-align: left;">' .
                        __(
-                           'You will need a Paygate account in order to use the Paygate Add-On.',
+                           'You will need a Payfast Gateway account in order to use the Payfast Gateway Add-On.',
                            'gravityformspaygate'
                        ) .
                        '</p>
             <ul>
                 <li>' . sprintf(
-                           __('Go to the %sPaygate Website%s in order to register an account.', 'gravityformspaygate'),
+                           __('Go to the %sPayfast Gateway Website%s in order to register an account.', 'gravityformspaygate'),
                            '<a href="https://payfast.io/paygate-signup/" target="_blank">',
                            '</a>'
                        ) . '</li>' .
@@ -60,15 +60,15 @@ class PaygateGFForm
         return [
             [
                 'name'     => 'paygateMerchantId',
-                'label'    => __('Paygate ID ', 'gravityformspaygate'),
+                'label'    => __('Terminal ID ', 'gravityformspaygate'),
                 'type'     => 'text',
                 'class'    => 'medium',
                 'required' => true,
                 'tooltip'  => self::H6_TAG .
-                              __('Paygate ID', 'gravityformspaygate') .
+                              __('Terminal ID', 'gravityformspaygate') .
                               self::H6_TAG_CLOSING .
                               __(
-                                  'This is the Paygate ID, received from Paygate.',
+                                  'This is the Terminal ID, received from Payfast Gateway.',
                                   'gravityformspaygate'
                               ),
             ],
@@ -79,9 +79,9 @@ class PaygateGFForm
                 'class'    => 'medium',
                 'required' => true,
                 'tooltip'  => self::H6_TAG .
-                              __('Paygate Merchant Key', 'gravityformspaygate') .
+                              __('Encryption Key', 'gravityformspaygate') .
                               self::H6_TAG_CLOSING .
-                              __('This is the Encryption Key set in the Paygate Back Office.', 'gravityformspaygate'),
+                              __('This is the Encryption Key set in the Payfast Gateway Back Office.', 'gravityformspaygate'),
             ],
             [
                 'name'          => 'testmode',
@@ -105,7 +105,7 @@ class PaygateGFForm
                                    __('Mode', 'gravityformspaygate') .
                                    self::H6_TAG_CLOSING .
                                    __(
-                                       'Uses a Paygate test account. Request test cards from Paygate',
+                                       'Uses a Payfast Gateway test account. Request test cards from Payfast Gateway',
                                        'gravityformspaygate'
                                    ),
             ],
@@ -197,7 +197,7 @@ class PaygateGFForm
                               self::H6_TAG_CLOSING .
                               __(
                                   'Enter the text that should appear on the continue button once payment has
-                                   been completed via Paygate.',
+                                   been completed via Payfast Gateway.',
                                   'gravityformspaygate'
                               ),
             ],
@@ -212,7 +212,7 @@ class PaygateGFForm
                               self::H6_TAG_CLOSING .
                               __(
                                   'Enter the URL the user should be sent to should they cancel before completing
-                                   their payment. It currently defaults to the Paygate website.',
+                                   their payment. It currently defaults to the Payfast Gateway website.',
                                   'gravityformspaygate'
                               ),
             ],

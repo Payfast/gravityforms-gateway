@@ -37,8 +37,8 @@ class PayGateGF extends GFPaymentAddOn
     //phpcs:disable PSR2.Classes.PropertyDeclaration.Underscore
     //phpcs:disable PSR1.Methods.CamelCapsMethodName.NotCamelCaps
 
-    private const PAYGATE_REDIRECT_RESPONSE = 'Paygate Redirect Response';
-    private const PAYGATE_NOTIFY_RESPONSE   = 'Paygate Notify Response';
+    private const PAYGATE_REDIRECT_RESPONSE = 'Payfast Gateway Redirect Response';
+    private const PAYGATE_NOTIFY_RESPONSE   = 'Payfast Gateway Notify Response';
 
     public const         INIT_TRANS_URL     = 'https://secure.paygate.co.za/payweb3/initiate.trans';
     public const         QUERY_TRANS_URL    = 'https://secure.paygate.co.za/payweb3/query.trans';
@@ -51,7 +51,7 @@ class PayGateGF extends GFPaymentAddOn
     protected $_full_path = __FILE__;
     protected $_url = 'http://www.gravityforms.com';
     protected $_title = 'Gravity Forms Paygate Add-On';
-    protected $_short_title = 'Paygate';
+    protected $_short_title = 'Payfast Gateway';
     // Permissions
     protected $_supports_callbacks = true;
     protected $_capabilities = ['gravityforms_paygate', 'gravityforms_paygate_uninstall'];
@@ -415,7 +415,7 @@ class PayGateGF extends GFPaymentAddOn
         $settings = $this->get_plugin_settings();
         if (!rgar($settings, 'gf_paygate_configured')) {
             return sprintf(
-                __('To get started, configure your %sPaygate Settings%s!', 'gravityformspaygate'),
+                __('To get started, configure your %Payfast Gateway Settings%s!', 'gravityformspaygate'),
                 '<a href="' . admin_url('admin.php?page=gf_settings&subview=' . $this->_slug) . '">',
                 '</a>'
             );
@@ -439,7 +439,7 @@ class PayGateGF extends GFPaymentAddOn
 
         $message          = [
             'name'  => 'message',
-            'label' => __('Paygate does not currently support subscription billing', 'gravityformsstripe'),
+            'label' => __('Payfast Gateway does not currently support subscription billing', 'gravityformsstripe'),
             'style' => 'width:40px;text-align:center;',
             'type'  => 'checkbox',
         ];
@@ -474,7 +474,7 @@ class PayGateGF extends GFPaymentAddOn
         $fields = [
             [
                 'name'  => 'logo',
-                'label' => __('Paygate', 'gravityformspaygate'),
+                'label' => __('Payfast Gateway', 'gravityformspaygate'),
                 'type'  => 'custom'
             ],
         ];
@@ -557,7 +557,7 @@ class PayGateGF extends GFPaymentAddOn
     {
         // Call the parent method if it exists and combine/override its behavior
         $parentTitle = parent::field_map_title(); // Ensure this line works without causing errors
-        return $parentTitle . ' - ' . __('Paygate Field', 'gravityformspaygate');
+        return $parentTitle . ' - ' . __('Payfast Gateway Field', 'gravityformspaygate');
     }
 
     /**
@@ -1260,12 +1260,12 @@ class PayGateGF extends GFPaymentAddOn
 
         <div class="wrap about-wrap">
             <h1><?php
-                _e('Paygate Add-On', 'gravityformspaygate') ?></h1>
+                _e('Payfast Gateway Add-On', 'gravityformspaygate') ?></h1>
             <div class="about-text">
                 <?php
                 _e(
-                    'Thank you for updating! The new version of the Gravity Forms Paygate Add-On makes changes
-                     to how you manage your Paygate integration.',
+                    'Thank you for updating! The new version of the Gravity Forms Payfast Gateway Add-On makes changes
+                     to how you manage your Payfast Gateway integration.',
                     'gravityformspaygate'
                 );
                 ?>
@@ -1275,12 +1275,12 @@ class PayGateGF extends GFPaymentAddOn
                 <div class="feature-section col two-col">
                     <div class="col-1">
                         <h3><?php
-                            _e('Manage Paygate Contextually', 'gravityformspaygate') ?></h3>
+                            _e('Manage Payfast Gateway Contextually', 'gravityformspaygate') ?></h3>
                         <p>
                             <?php
                             _e(
-                                'Paygate Feeds are now accessed via the Paygate sub-menu within the
-                                 Form Settings for the Form you would like to integrate Paygate with.',
+                                'Payfast Gateway Feeds are now accessed via the Payfast Gateway sub-menu within the
+                                 Form Settings for the Form you would like to integrate Payfast Gateway with.',
                                 'gravityformspaygate'
                             )
                             ?>
@@ -1805,7 +1805,7 @@ class PayGateGF extends GFPaymentAddOn
         // Copy transactions from the paygate transaction table to the add payment transaction table
         global $wpdb;
         $old_table_name = $this->get_old_transaction_table_name();
-        $this->log_debug(__METHOD__ . '(): Copying old Paygate transactions into new table structure.');
+        $this->log_debug(__METHOD__ . '(): Copying old Payfast Gateway transactions into new table structure.');
 
         $new_table_name = $this->get_new_transaction_table_name();
 

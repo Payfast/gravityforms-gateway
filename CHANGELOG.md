@@ -1,12 +1,18 @@
 # Changelog
 
-## [2.6.1](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.6.1)
+## [2.7.0](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.7.0)
+
+### Added
+- Updated Common Library to version 1.4.0.
+- Revised configuration branding to Payfast Gateway.
+
+## [2.6.1](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.6.1)
 
 ### Fixed
 
 - Resolved issue with Gravity Forms Multi Currency Add-on.
 
-## [2.6.0](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.6.0)
+## [2.6.0](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.6.0)
 
 ### Added
 
@@ -14,7 +20,7 @@
 - Code standards for PHP 8.1.
 - Integrated with the Payfast Common Library.
 
-## [2.5.4](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.5.4)
+## [2.5.4](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.5.4)
 
 ### Added
 
@@ -25,7 +31,7 @@
 - Clash with multiple gateways.
 - Issue where active feeds weren't running correctly.
 
-## [2.5.3](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.5.3)
+## [2.5.3](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.5.3)
 
 ### Added
 
@@ -36,7 +42,7 @@
 
 - Bug fixes and improvements.
 
-## [2.5.2](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.5.2)
+## [2.5.2](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.5.2)
 
 ### Added
 
@@ -47,7 +53,7 @@
 
 - Bug fixes and improvements.
 
-## [2.5.1](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.5.1)
+## [2.5.1](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.5.1)
 
 ### Added
 
@@ -58,7 +64,7 @@
 
 - Bug fixes and improvements.
 
-## [2.5.0](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.5.0)
+## [2.5.0](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.5.0)
 
 ### Added
 
@@ -69,7 +75,7 @@
 - Use correct plugin version.
 - Improve IPN reliability.
 
-## [2.2.11](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.2.11)
+## [2.2.11](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.2.11)
 
 ### Added
 
@@ -83,19 +89,19 @@
 
 - Notify in redirect link.
 
-## [2.2.10](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.2.10)
+## [2.2.10](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.2.10)
 
 ### Fixed
 
 - WP Error in updater class.
 
-## [2.2.9](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.2.9)
+## [2.2.9](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.2.9)
 
 ### Added
 
 - Auto-update feature.
 
-## [2.2.8](https://github.com/Paygate/PayWeb_Gravity_Forms/releases/tag/v2.2.8)
+## [2.2.8](https://github.com/Payfast/gravityforms-gateway/releases/tag/v2.2.8)
 
 ### Added
 

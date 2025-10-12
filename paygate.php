@@ -1,10 +1,10 @@
 <?php
 
 /**
- * Plugin Name: Gravity Forms Paygate Add-On
- * Plugin URI: https://github.com/PayGate/PayWeb_Gravity_Forms
- * Description: Integrates Gravity Forms with Paygate, a South African payment gateway.
- * Version: 2.6.1
+ * Plugin Name: Gravity Forms Payfast Gateway Add-On
+ * Plugin URI: https://github.com/Payfast/gravityforms-gateway
+ * Description: Integrates Gravity Forms with Payfast Gateway, a South African payment gateway.
+ * Version: 2.7.0
  * Tested: 6.8
  * Author: Payfast (Pty) Ltd
  * Author URI: https://payfast.io/
@@ -63,11 +63,11 @@ function paygate_init(): void
         $config = [
             'slug'               => plugin_basename(__FILE__),
             'proper_folder_name' => 'gravity-forms-paygate-plugin',
-            'api_url'            => 'https://api.github.com/repos/PayGate/PayWeb_Gravity_Forms',
-            'raw_url'            => 'https://raw.github.com/PayGate/PayWeb_Gravity_Forms/master',
-            'github_url'         => 'https://github.com/PayGate/PayWeb_Gravity_Forms',
-            'zip_url'            => 'https://github.com/PayGate/PayWeb_Gravity_Forms/archive/master.zip',
-            'homepage'           => 'https://github.com/PayGate/PayWeb_Gravity_Forms',
+            'api_url'            => 'https://api.github.com/repos/Payfast/gravityforms-gateway',
+            'raw_url'            => 'https://raw.github.com/Payfast/gravityforms-gateway',
+            'github_url'         => 'https://github.com/Payfast/gravityforms-gateway',
+            'zip_url'            => 'https://github.com/Payfast/gravityforms-gateway/archive/master.zip',
+            'homepage'           => 'https://github.com/Payfast/gravityforms-gateway',
             'sslverify'          => true,
             'requires'           => '4.0',
             'tested'             => '6.0.2',
